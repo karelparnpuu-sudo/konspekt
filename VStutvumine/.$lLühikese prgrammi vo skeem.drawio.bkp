@@ -1,0 +1,43 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.2.5 Chrome/138.0.7204.251 Electron/37.6.1 Safari/537.36" version="28.2.5">
+  <diagram name="Leht-1" id="RzIvcbGLAEOnrtuJLgo-">
+    <mxGraphModel dx="784" dy="1192" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="G-C_wyOlz6wRpjFMSdhO-3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="G-C_wyOlz6wRpjFMSdhO-1" target="G-C_wyOlz6wRpjFMSdhO-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="G-C_wyOlz6wRpjFMSdhO-1" value="ALGUS" style="ellipse;whiteSpace=wrap;html=1;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;" vertex="1" parent="1">
+          <mxGeometry x="250" y="110" width="180" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="G-C_wyOlz6wRpjFMSdhO-5" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="G-C_wyOlz6wRpjFMSdhO-2" target="G-C_wyOlz6wRpjFMSdhO-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="G-C_wyOlz6wRpjFMSdhO-2" value="tekitab string andmetüüpi muutuja&quot;sõnumi&quot; mis on hetkel tühi" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#a20025;fontColor=#ffffff;strokeColor=#6F0000;" vertex="1" parent="1">
+          <mxGeometry x="192.5" y="240" width="295" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="G-C_wyOlz6wRpjFMSdhO-7" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="G-C_wyOlz6wRpjFMSdhO-4" target="G-C_wyOlz6wRpjFMSdhO-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="G-C_wyOlz6wRpjFMSdhO-4" value="kuva asutajale sõnum &quot;Hello, World&quot;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#a20025;fontColor=#ffffff;strokeColor=#6F0000;" vertex="1" parent="1">
+          <mxGeometry x="192.5" y="380" width="295" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="G-C_wyOlz6wRpjFMSdhO-9" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="G-C_wyOlz6wRpjFMSdhO-6" target="G-C_wyOlz6wRpjFMSdhO-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="G-C_wyOlz6wRpjFMSdhO-6" value="ootab kuni kasutaja sisetab muutijasse &quot;sõnum&quot; mingisuguse teksti" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#994C00;fontColor=#000000;strokeColor=#BD7000;" vertex="1" parent="1">
+          <mxGeometry x="280" y="525" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="G-C_wyOlz6wRpjFMSdhO-11" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="G-C_wyOlz6wRpjFMSdhO-8" target="G-C_wyOlz6wRpjFMSdhO-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="G-C_wyOlz6wRpjFMSdhO-8" value="kuva kastajale muutujas &quot;sõnum&quot; olev test." style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#a20025;fontColor=#ffffff;strokeColor=#6F0000;" vertex="1" parent="1">
+          <mxGeometry x="210" y="660" width="260" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="G-C_wyOlz6wRpjFMSdhO-10" value="LÕPP" style="ellipse;whiteSpace=wrap;html=1;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;" vertex="1" parent="1">
+          <mxGeometry x="250" y="830" width="180" height="80" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

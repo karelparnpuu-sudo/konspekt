@@ -1,0 +1,61 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.2.5 Chrome/138.0.7204.251 Electron/37.6.1 Safari/537.36" version="28.2.5">
+  <diagram name="Leht-1" id="9weOCn28i6j_E_7EnkZY">
+    <mxGraphModel dx="2586" dy="1192" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="8qit3SxRJhqLWwLxe7ak-5" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="8qit3SxRJhqLWwLxe7ak-2" target="8qit3SxRJhqLWwLxe7ak-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8qit3SxRJhqLWwLxe7ak-2" value="Algus" style="ellipse;whiteSpace=wrap;html=1;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;" vertex="1" parent="1">
+          <mxGeometry x="-450" y="70" width="160" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="8qit3SxRJhqLWwLxe7ak-3" value="Vooskeem prgramile mis liidab kaks arvu kokku ja kuvab kasutajale selle tulemuse" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="-1050" y="110" width="460" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="8qit3SxRJhqLWwLxe7ak-7" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="8qit3SxRJhqLWwLxe7ak-4" target="8qit3SxRJhqLWwLxe7ak-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8qit3SxRJhqLWwLxe7ak-4" value="Tekita täisarvu andmetüüp muutuja &quot;asrv1&quot; kus väärtus on hetkel 0" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#a20025;fontColor=#ffffff;strokeColor=#6F0000;" vertex="1" parent="1">
+          <mxGeometry x="-480" y="210" width="220" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="8qit3SxRJhqLWwLxe7ak-9" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="8qit3SxRJhqLWwLxe7ak-6" target="8qit3SxRJhqLWwLxe7ak-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8qit3SxRJhqLWwLxe7ak-6" value="Tekita täisarvu andmetüüp muutuja &quot;asrv2&quot; kus väärtus on hetkel 0" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#a20025;fontColor=#ffffff;strokeColor=#6F0000;" vertex="1" parent="1">
+          <mxGeometry x="-480" y="350" width="220" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="8qit3SxRJhqLWwLxe7ak-11" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="8qit3SxRJhqLWwLxe7ak-8" target="8qit3SxRJhqLWwLxe7ak-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8qit3SxRJhqLWwLxe7ak-8" value="Oota kuni kasutaja sisestab muutujasse&quot;arv1&quot; arvväärtuse" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f0a30a;fontColor=#000000;strokeColor=#BD7000;" vertex="1" parent="1">
+          <mxGeometry x="-455" y="500" width="170" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="8qit3SxRJhqLWwLxe7ak-13" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="8qit3SxRJhqLWwLxe7ak-10" target="8qit3SxRJhqLWwLxe7ak-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8qit3SxRJhqLWwLxe7ak-10" value="Oota kuni kasutaja sisestab muutujasse&quot;arv2&quot; arvväärtuse" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f0a30a;fontColor=#000000;strokeColor=#BD7000;" vertex="1" parent="1">
+          <mxGeometry x="-455" y="640" width="170" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="8qit3SxRJhqLWwLxe7ak-15" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="8qit3SxRJhqLWwLxe7ak-12" target="8qit3SxRJhqLWwLxe7ak-14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8qit3SxRJhqLWwLxe7ak-12" value="Tekita täisarvu andmetüüp muutuja &quot;summa&quot; kus väärtus on muutujate &quot;arv1&quot; ja &quot;arv2&quot; liidetud tulemus" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#a20025;fontColor=#ffffff;strokeColor=#6F0000;" vertex="1" parent="1">
+          <mxGeometry x="-480" y="760" width="220" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="8qit3SxRJhqLWwLxe7ak-17" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="8qit3SxRJhqLWwLxe7ak-14" target="8qit3SxRJhqLWwLxe7ak-16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8qit3SxRJhqLWwLxe7ak-14" value="Kuva kasutajale muutuja &quot;summa&quot; väärtus koos sõnumiga &quot;Liitmistelegte tulemuste tulemus on &quot;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#a20025;fontColor=#ffffff;strokeColor=#6F0000;" vertex="1" parent="1">
+          <mxGeometry x="-480" y="900" width="220" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="8qit3SxRJhqLWwLxe7ak-16" value="lõpp" style="ellipse;whiteSpace=wrap;html=1;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;" vertex="1" parent="1">
+          <mxGeometry x="-430" y="1010" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="8qit3SxRJhqLWwLxe7ak-18" value="" style="triangle;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-660" y="1020" width="60" height="80" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
